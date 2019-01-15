@@ -1,3 +1,3 @@
 # UML Diagrammen
 
-[[https://github.com/Daniel-I-Am/OOP-project/blob/master/wiki/images/UML.png|alt=UMLDiagram]]
+[[https://raw.githubusercontent.com/Daniel-I-Am/OOP-project/master/wiki/images/UML.png|alt=UMLDiagram]]
